@@ -1,0 +1,16 @@
+{
+    "perfil": {
+        "nome": "tiago",
+        "idade": 15
+    },
+    "escolaridade": {
+        "escola": "ceopa",
+        "curso": "DS",
+        "conclusão do fundamental": "2023"
+    },
+    "endereço": {
+        "rua": "Estrada do Cerne km 35",
+        "bairro": "Bateias",
+        "cep": "83648000"
+    }
+}
